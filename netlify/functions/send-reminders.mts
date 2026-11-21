@@ -161,7 +161,7 @@ async function sendReminder({
   if ((signup.reminder_preference === 'sms' || signup.reminder_preference === 'both') && signup.phone) {
     try {
       const smsBody = isToday
-        ? `${eventName} reminder: Your shift is TODAY at ${formatTime(slot.start_time)} at ${locationName}. Go Raiders! - Huntley Band Boosters`
+        ? `${eventName} reminder: Your shift is TODAY at ${formatTime(slot.start_time)} at ${locationName}. Go Raiders! Reply STOP to opt out. - Huntley Band Boosters`
         : `${eventName} reminder: Your shift is coming up! ${formattedDate} at ${formatTime(slot.start_time)}, ${locationName}. Reply STOP to opt out. - Huntley Band Boosters`
 
       await twilioClient.messages.create({

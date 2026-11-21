@@ -135,7 +135,7 @@ export default function SMSOptInPage() {
             <div>
               <p className="text-xs font-semibold text-gray-500 uppercase mb-2">Reminder 2 (24 hours before or day-of shift):</p>
               <div className="bg-gray-50 border border-gray-200 rounded-lg p-3 text-sm text-gray-700">
-                [Event Name] reminder: Your shift is TODAY at [Start Time] at [Location Name]. Go Raiders! - Huntley Band Boosters
+                [Event Name] reminder: Your shift is TODAY at [Start Time] at [Location Name]. Go Raiders! Reply STOP to opt out. - Huntley Band Boosters
               </div>
             </div>
           </div>
