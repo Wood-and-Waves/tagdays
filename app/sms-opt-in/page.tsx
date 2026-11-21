@@ -20,8 +20,9 @@ export default function SMSOptInPage() {
           <h2 className="text-lg font-bold text-gray-900 mb-3">Overview</h2>
           <p className="text-gray-600">
             Huntley High School Band Boosters uses SMS messaging to send volunteer shift
-            confirmations and reminders for the annual Tag Days fundraiser. This page
-            documents how volunteers opt in to receive SMS messages from us.
+            confirmations and reminders for its fundraising events, including concession
+            stands and the annual Tag Days fundraiser. This page documents how volunteers
+            opt in to receive SMS messages from us.
           </p>
           <div className="mt-4 bg-gray-50 rounded-lg p-4 text-sm text-gray-600 space-y-1">
             <p><strong>Organization:</strong> Huntley High School Band Boosters</p>
@@ -122,19 +123,19 @@ export default function SMSOptInPage() {
             <div>
               <p className="text-xs font-semibold text-gray-500 uppercase mb-2">Confirmation (sent immediately after signup):</p>
               <div className="bg-gray-50 border border-gray-200 rounded-lg p-3 text-sm text-gray-700">
-                Hi [First Name]! You're signed up for Tag Days 2026. Location: [Location Name]. Date: [Date], [Start Time]-[End Time]. Arrive at band room 20-30 min early. Go Raiders! - Huntley Band Boosters
+                Hi [First Name]! You're signed up for [Event Name]. Location: [Location Name]. Date: [Date], [Start Time]–[End Time]. Arrive 20-30 min early. Reply STOP to opt out. - Huntley Band Boosters
               </div>
             </div>
             <div>
               <p className="text-xs font-semibold text-gray-500 uppercase mb-2">Reminder 1 (72 hours before shift):</p>
               <div className="bg-gray-50 border border-gray-200 rounded-lg p-3 text-sm text-gray-700">
-                Reminder: Your Tag Days shift is coming up! [Date] at [Start Time], [Location Name]. Arrive at band room 20-30 min early. Reply STOP to opt out. - Huntley Band Boosters
+                [Event Name] reminder: Your shift is coming up! [Date] at [Start Time], [Location Name]. Reply STOP to opt out. - Huntley Band Boosters
               </div>
             </div>
             <div>
               <p className="text-xs font-semibold text-gray-500 uppercase mb-2">Reminder 2 (24 hours before or day-of shift):</p>
               <div className="bg-gray-50 border border-gray-200 rounded-lg p-3 text-sm text-gray-700">
-                Tag Days reminder: Your shift is TODAY at [Start Time] at [Location Name]. Arrive at band room 20-30 min early. Go Raiders! - Huntley Band Boosters
+                [Event Name] reminder: Your shift is TODAY at [Start Time] at [Location Name]. Go Raiders! - Huntley Band Boosters
               </div>
             </div>
           </div>
