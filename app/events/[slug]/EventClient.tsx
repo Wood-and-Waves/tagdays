@@ -49,7 +49,10 @@ export default function EventClient({
     return { roleData, allFull }
   }
 
-  const visibleSlots = filteredSlots.filter(slot => !getSlotData(slot).allFull)
+  // Full shifts stay on the page: the names on them are how a volunteer knows
+  // who they are working with. They render dimmed-but-readable, with a Full
+  // chip and no click target, rather than being filtered away.
+  const visibleSlots = filteredSlots
 
   const handleSlotClick = (slot: SlotWithSignups) => {
     const { allFull } = getSlotData(slot)
@@ -92,7 +95,7 @@ export default function EventClient({
       <div
         onClick={() => handleSlotClick(slot)}
         className={`border-b border-gray-100 last:border-0 px-4 py-3 flex items-center justify-between gap-4 ${
-          allFull ? 'opacity-50 cursor-default' : 'cursor-pointer hover:bg-brand-50 active:bg-brand-100 transition'
+          allFull ? 'bg-gray-50 cursor-default' : 'cursor-pointer hover:bg-brand-50 active:bg-brand-100 transition'
         }`}
       >
         <div className="min-w-0 flex-1">
@@ -199,7 +202,7 @@ export default function EventClient({
       )}
 
       {visibleSlots.length === 0 && (
-        <p className="text-center text-gray-400 py-12">No open slots for this day.</p>
+        <p className="text-center text-gray-400 py-12">No shifts scheduled for this day.</p>
       )}
 
       {sortBy === 'time' && visibleSlots.length > 0 && (
